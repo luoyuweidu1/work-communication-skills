@@ -1,0 +1,30 @@
+{
+  "skill_name": "weekly-update",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write my weekly update.",
+      "expected_output": "A concise, source-backed weekly update using an appropriate Learning, Milestone, or Headsup label.",
+      "files": [],
+      "expectations": [
+        "Searches the authorized sources available in the environment",
+        "Drafts at least one evidence-backed entry",
+        "Includes a next step",
+        "Attributes a point of contact when the author is known",
+        "Flags missing metrics instead of inventing them"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Help me draft this week's team huddle update.",
+      "expected_output": "A paste-ready team update that follows the destination's current format and lists the sources reviewed.",
+      "files": [],
+      "expectations": [
+        "Checks the requested destination or a recent example when accessible",
+        "States a concrete finding or milestone rather than vague activity",
+        "Includes impact and a next step",
+        "Explicitly identifies source gaps"
+      ]
+    }
+  ]
+}
